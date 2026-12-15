@@ -18,10 +18,10 @@ jobs:
       matrix:
         include:
           - name: darwin-x64
-            os: macos-14
+            os: macos-latest
             arch: x64
           - name: darwin-arm64
-            os: macos-14
+            os: macos-latest
             arch: arm64
           - name: win32-x86
             os: windows-2022
